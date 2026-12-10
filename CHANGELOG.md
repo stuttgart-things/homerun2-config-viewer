@@ -1,3 +1,10 @@
+## [0.7.1](https://github.com/stuttgart-things/homerun2-config-viewer/compare/v0.7.0...v0.7.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump go toolchain to 1.26.12 for stdlib CVEs ([#57](https://github.com/stuttgart-things/homerun2-config-viewer/issues/57)) ([e19b2df](https://github.com/stuttgart-things/homerun2-config-viewer/commit/e19b2df6358388ab176a2dc67467822a3496ab44))
+
 # [0.7.0](https://github.com/stuttgart-things/homerun2-config-viewer/compare/v0.6.0...v0.7.0) (2026-10-20)
 
 

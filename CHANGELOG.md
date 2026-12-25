@@ -1,3 +1,10 @@
+## [0.7.2](https://github.com/stuttgart-things/homerun2-config-viewer/compare/v0.7.1...v0.7.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update golang.org/x/net to v0.64.0 for two CVEs ([#60](https://github.com/stuttgart-things/homerun2-config-viewer/issues/60)) ([fb9de1f](https://github.com/stuttgart-things/homerun2-config-viewer/commit/fb9de1fa5a4602d6f29646d464fe76ea844987c8))
+
 ## [0.7.1](https://github.com/stuttgart-things/homerun2-config-viewer/compare/v0.7.0...v0.7.1) (2026-12-10)
 
 

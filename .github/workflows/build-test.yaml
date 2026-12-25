@@ -26,7 +26,7 @@ jobs:
       - name: Dagger lint
         uses: dagger/dagger-for-github@v8.4.1
         with:
-          version: "0.21.12"
+          version: "1.0.0"
           module: ./dagger
           call: lint --src . --progress plain
           cloud-token: ${{ secrets.DAGGER_CLOUD_TOKEN }}
@@ -35,7 +35,7 @@ jobs:
       - name: Dagger govulncheck
         uses: dagger/dagger-for-github@v8.4.1
         with:
-          version: "0.21.12"
+          version: "1.0.0"
           module: ./dagger
           call: >-
             govulncheck --src . --fail-on-vuln=true --progress plain
@@ -52,7 +52,7 @@ jobs:
       - name: Dagger go test
         uses: dagger/dagger-for-github@v8.4.1
         with:
-          version: "0.21.12"
+          version: "1.0.0"
           module: ./dagger
           call: test --src . --progress plain
           cloud-token: ${{ secrets.DAGGER_CLOUD_TOKEN }}
@@ -60,7 +60,7 @@ jobs:
       - name: Dagger smoke test
         uses: dagger/dagger-for-github@v8.4.1
         with:
-          version: "0.21.12"
+          version: "1.0.0"
           module: ./dagger
           call: smoke-test --src . --progress plain
           cloud-token: ${{ secrets.DAGGER_CLOUD_TOKEN }}

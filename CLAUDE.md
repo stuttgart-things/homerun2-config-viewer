@@ -13,7 +13,7 @@ Background and design: stuttgart-things/homerun-library#122, build-out tracked i
 - **Kubernetes**: `client-go`, namespace-scoped, `get/list` on deployments and configmaps only
 - **UI**: `embed` + `html/template` + vendored htmx + Pico CSS (as in core-catcher / demo-pitcher)
 - **Build**: ko (`.ko.yaml`), no Dockerfile
-- **CI**: Dagger module (`dagger/`), Taskfile
+- **CI**: Dagger module (`.dagger/homerun2-config-viewer/`), Taskfile
 - **Deploy**: KCL manifests (`kcl/`), Kustomize OCI base
 - **Infra**: GitHub Actions, semantic-release. The Release workflow runs after every successful image build on main, as in the sibling services, so a merged `feat:` or `fix:` is released.
 
@@ -62,7 +62,7 @@ Background and design: stuttgart-things/homerun-library#122, build-out tracked i
 | `internal/snapshot/` | TTL cache over discovery: concurrent requests share one rebuild, a failed rebuild keeps the last good snapshot and is not retried within the TTL |
 | `internal/banner/` | animated TUI startup banner |
 | `kcl/` | KCL deployment: Deployment, Service, ServiceAccount, namespace-scoped Role + RoleBinding (get/list deployments and configmaps only), ConfigMap, optional HTTPRoute |
-| `dagger/main.go` | CI functions: Lint, Govulncheck, Test, SmokeTest, Build, BuildImage, ScanImage |
+| `.dagger/homerun2-config-viewer/main.go` | CI functions: Lint, Govulncheck, Test, SmokeTest, Build, BuildImage, ScanImage |
 
 ## Pages
 

@@ -2,7 +2,7 @@
 
 ## Dagger functions
 
-`dagger/main.go`, wrapping the stuttgart-things `go` and `trivy` modules:
+`.dagger/homerun2-config-viewer/main.go`, wrapping the stuttgart-things `go` and `trivy` modules:
 
 | Function | Does | Task |
 |---|---|---|

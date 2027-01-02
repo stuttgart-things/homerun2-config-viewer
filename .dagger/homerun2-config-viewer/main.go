@@ -8,14 +8,14 @@ package main
 
 import (
 	"context"
-	"dagger/dagger/internal/dagger"
+	"dagger/homerun2-config-viewer/internal/dagger"
 	"fmt"
 )
 
-type Dagger struct{}
+type Homerun2ConfigViewer struct{}
 
 // Lint runs golangci-lint on the source code
-func (m *Dagger) Lint(
+func (m *Homerun2ConfigViewer) Lint(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -30,7 +30,7 @@ func (m *Dagger) Lint(
 // Govulncheck reports vulnerabilities from the Go vulnerability database that
 // are reachable from this module's code. It complements the Trivy image scan:
 // Trivy covers the base image, this covers the Go module graph.
-func (m *Dagger) Govulncheck(
+func (m *Homerun2ConfigViewer) Govulncheck(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -73,7 +73,7 @@ exit 0
 // tested against client-go's fake clientset.
 //
 // It returns the test output and fails the call when a test fails.
-func (m *Dagger) Test(
+func (m *Homerun2ConfigViewer) Test(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -89,7 +89,7 @@ func (m *Dagger) Test(
 }
 
 // Build compiles the Go binary
-func (m *Dagger) Build(
+func (m *Homerun2ConfigViewer) Build(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -123,7 +123,7 @@ func (m *Dagger) Build(
 // 503 rather than an empty namespace. The viewer needs no cluster to start - only to show
 // something - so this catches a binary that does not start or does not serve,
 // without one.
-func (m *Dagger) SmokeTest(
+func (m *Homerun2ConfigViewer) SmokeTest(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -172,7 +172,7 @@ done
 }
 
 // BuildImage builds a container image using ko and optionally pushes it
-func (m *Dagger) BuildImage(
+func (m *Homerun2ConfigViewer) BuildImage(
 	ctx context.Context,
 	src *dagger.Directory,
 	// +optional
@@ -189,7 +189,7 @@ func (m *Dagger) BuildImage(
 }
 
 // ScanImage scans a container image for vulnerabilities using Trivy
-func (m *Dagger) ScanImage(
+func (m *Homerun2ConfigViewer) ScanImage(
 	ctx context.Context,
 	imageRef string,
 	// +optional
